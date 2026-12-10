@@ -1,3 +1,11 @@
+## [2.2.2]
+
+* Socket errors no longer crash the app. A write to a device that went away (the phone was in the background, the
+  device went off the network) is reported once on the message stream, and sending, flushing or closing a closed
+  socket does nothing.
+* Read messages by their length header. A message split over two network chunks, or several in one, no longer fails
+  to parse, and one unreadable message is skipped without dropping the next.
+
 ## [2.2.1]
 
 * Connect to a device's IPv4 address when it has one. Bonsoir 7 lists addresses in arrival order, so an IPv6

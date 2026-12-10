@@ -1,6 +1,6 @@
 name: cast
 description: Dart package to discover and connect with Chromecast devices
-version: 2.2.1
+version: 2.2.2
 homepage: https://github.com/johnvuko/flutter_cast
 
 environment:
@@ -10,8 +10,11 @@ dependencies:
   bonsoir: '>=7.0.0 <8.0.0'
   flutter:
     sdk: flutter
+  meta: ^1.9.0
   protobuf: ^6.0.0
 
 dev_dependencies:
+  flutter_test:
+    sdk: flutter
   pedantic: ^1.11.1
   protoc_plugin: ^25.0.0
